@@ -1,5 +1,3 @@
-Welcome to the 5G course!
-
 Installation guide includes:
 
 * [Required Environment](https://github.com/anhtien17/free5GC/wiki/Environment)
