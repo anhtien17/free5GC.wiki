@@ -3,7 +3,7 @@
 In this course, simulations have been tested against the following environment:
 
 * Software
-  * OS: Ubuntu 18.04
+  * OS: Ubuntu 20.04.2.0
   * gcc 7.3.0
   * Go 1.14.4 linux/amd64
   * Kernel version 5.4.0-65-generic
