@@ -9,7 +9,7 @@ The following text shows how to set Default GRUB kernel boot.
 
 Copy the following text in the result:
 ```bash
-   $ gnulinux-advanced-43fea22c-500a-4846-ab6d-ecd32e472183
+   gnulinux-advanced-43fea22c-500a-4846-ab6d-ecd32e472183
 ```
 
 2. Get the `$menuentry_id_option` for the `5.4.0-42-generic` kernel boot: 
