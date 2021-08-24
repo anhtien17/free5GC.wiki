@@ -53,3 +53,5 @@ GRUB_DEFAULT='gnulinux-advanced-43fea22c-500a-4846-ab6d-ecd32e472183>gnulinux-5.
 ```
 
 Remember that there is `>` between these texts.
+
+Follow [this guide](http://www.humans-enabled.com/2014/08/how-to-set-default-grub-kernel-boot.html) for more detail.
